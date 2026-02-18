@@ -1,0 +1,42 @@
+[
+  {
+    "content": "Phase 1a-c: JARVIS, OfflineMPCs, Tools repos created and pushed",
+    "status": "completed",
+    "activeForm": "Submodule repos created"
+  },
+  {
+    "content": "Move ClaudeChatHistory into JARVIS + fix .gitkeep files, push",
+    "status": "in_progress",
+    "activeForm": "Moving ClaudeChatHistory into JARVIS"
+  },
+  {
+    "content": "Create PortableChat repo, add as submodule",
+    "status": "pending",
+    "activeForm": "Creating PortableChat repo"
+  },
+  {
+    "content": "Create GitHubVault repo with 90 nested submodules",
+    "status": "pending",
+    "activeForm": "Creating GitHubVault submodule repo"
+  },
+  {
+    "content": "Restore local data from backups, verify, delete backups",
+    "status": "pending",
+    "activeForm": "Restoring local data"
+  },
+  {
+    "content": "Update root .gitignore, create bootstrap/README",
+    "status": "pending",
+    "activeForm": "Creating root config files"
+  },
+  {
+    "content": "Create Workspace root repo on GitHub, commit, push",
+    "status": "pending",
+    "activeForm": "Pushing root repo"
+  },
+  {
+    "content": "Verify with test clone",
+    "status": "pending",
+    "activeForm": "Verifying with test clone"
+  }
+]

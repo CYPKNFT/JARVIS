@@ -1,0 +1,114 @@
+# GitHubVault
+
+A collection of cloned GitHub repositories for reference and exploration.
+
+## Repos
+
+### FocalBoard
+Open-source project management tool (Trello/Notion alternative)
+- **Tech:** Go, TypeScript, React
+- **Source:** [CYPKNFT/focalboard](https://github.com/CYPKNFT/focalboard)
+
+### Lists
+Curated resource lists.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| AwesomList | Awesome lists of dev resources | [CYPKNFT/awesome](https://github.com/CYPKNFT/awesome) |
+| Free-For-Dev | Free tiers for dev tools and services | [CYPKNFT/free-for-dev](https://github.com/CYPKNFT/free-for-dev) |
+| HfDiffusers | Hugging Face diffusers library for image/audio/video generation | [CYPKNFT/diffusers](https://github.com/CYPKNFT/diffusers) |
+
+### PublicAPIs
+Collection of free public APIs categorized by topic.
+- **Source:** [CYPKNFT/public-apis](https://github.com/CYPKNFT/public-apis)
+
+### SupaBase
+Open-source Firebase alternative with Postgres, Auth, Storage, and Realtime.
+- **Tech:** TypeScript, Elixir, Postgres
+- **Source:** [CYPKNFT/supabase](https://github.com/CYPKNFT/supabase)
+
+### GenerativeImage
+Generative image model implementations.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| QwenImage | Qwen image generation model | [CYPKNFT/Qwen-Image](https://github.com/CYPKNFT/Qwen-Image) |
+
+### LLMFrameworks
+Frameworks and tooling for building LLM-powered applications.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| CrewAI | Multi-agent orchestration framework | [CYPKNFT/crewAI](https://github.com/CYPKNFT/crewAI) |
+| Docling | Document parsing and conversion for LLM pipelines | [CYPKNFT/docling](https://github.com/CYPKNFT/docling) |
+| LangChain | LLM application framework | [CYPKNFT/langchain](https://github.com/CYPKNFT/langchain) |
+| LlamaIndex | Data framework for RAG and LLM apps | [run-llama/llama_index](https://github.com/run-llama/llama_index) |
+
+### LLMs
+Large Language Model implementations and architectures.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| BitNet | 1-bit LLM inference framework | [CYPKNFT/BitNet](https://github.com/CYPKNFT/BitNet) |
+| DeepSeek-R1 | DeepSeek R1 reasoning model | [CYPKNFT/DeepSeek-R1](https://github.com/CYPKNFT/DeepSeek-R1) |
+| DeepSeek-V3 | DeepSeek V3 model | [CYPKNFT/DeepSeek-V3](https://github.com/CYPKNFT/DeepSeek-V3) |
+| Llama | Meta's LLaMA model | [CYPKNFT/llama](https://github.com/CYPKNFT/llama) |
+| OLMo-core | AI2's OLMo core training library | [CYPKNFT/OLMo-core](https://github.com/CYPKNFT/OLMo-core) |
+| Qwen3 | Qwen3 language model | [CYPKNFT/Qwen3](https://github.com/CYPKNFT/Qwen3) |
+| Qwen3-Omni | Qwen3 multimodal model | [CYPKNFT/Qwen3-Omni](https://github.com/CYPKNFT/Qwen3-Omni) |
+
+### UI
+Web and mobile UI frameworks for AI agents.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| claudecodeui | Desktop and mobile web UI for Claude Code | [CYPKNFT/claudecodeui](https://github.com/CYPKNFT/claudecodeui) |
+| happy | Mobile and web client for Claude Code with realtime voice | [CYPKNFT/happy](https://github.com/CYPKNFT/happy) |
+
+### Science/Mathematics/Cryptography
+Cryptography libraries, homomorphic encryption, and neural crypto implementations.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| Ciphey | Automated decryption/decoding tool | [CYPKNFT/Ciphey](https://github.com/CYPKNFT/Ciphey) |
+| fully-homomorphic-encryption | Google's FHE transpiler and libraries | [CYPKNFT/fully-homomorphic-encryption](https://github.com/CYPKNFT/fully-homomorphic-encryption) |
+| libsodium | Modern, portable crypto library | [CYPKNFT/libsodium](https://github.com/CYPKNFT/libsodium) |
+| neural-cryptography-tensorflow | Neural cryptography in TensorFlow | [CYPKNFT/neural-cryptography-tensorflow](https://github.com/CYPKNFT/neural-cryptography-tensorflow) |
+| ockam | End-to-end encrypted messaging and mutual auth | [CYPKNFT/ockam](https://github.com/CYPKNFT/ockam) |
+| openssl | TLS/SSL and general-purpose crypto library | [CYPKNFT/openssl](https://github.com/CYPKNFT/openssl) |
+| SEAL | Microsoft's homomorphic encryption library | [CYPKNFT/SEAL](https://github.com/CYPKNFT/SEAL) |
+
+### Science/Psychology
+Psychology and mental health AI implementations.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| psychopy | Psychology experiment builder (Python) | [CYPKNFT/psychopy](https://github.com/CYPKNFT/psychopy) |
+| SoulChat2.0 | Psychological counseling LLM | [CYPKNFT/SoulChat2.0](https://github.com/CYPKNFT/SoulChat2.0) |
+
+### OfflineMPCs
+Self-hosted MCP replacement stack — local CLI tools + SQLite replacing 11 cloud MCP servers (273 tool definitions). Includes 50 cloned doc repos, hybrid FTS5/vector search, project management, agent messaging, and optional Docker web UIs (Outline, Plane).
+- **Tech:** Python, Bash, SQLite, DuckDB, ChromaDB
+- **Source:** Local project (not forked)
+
+### MLFromScratch
+Python implementations of fundamental ML models and algorithms from scratch.
+- **Tech:** Python
+- **Source:** [CYPKNFT/ML-From-Scratch](https://github.com/CYPKNFT/ML-From-Scratch)
+
+### TheAlgorithms
+Algorithm and data structure implementations for learning.
+
+| Folder | Language | Source |
+|--------|----------|--------|
+| CPP | C++ | [CYPKNFT/CPPAlgorithms](https://github.com/CYPKNFT/CPPAlgorithms) |
+| Java | Java | [CYPKNFT/JavaAlgorithms](https://github.com/CYPKNFT/JavaAlgorithms) |
+| Python | Python | [CYPKNFT/PythonAlgorithms](https://github.com/CYPKNFT/PythonAlgorithms) |
+
+### TTS
+Text-to-Speech model implementations.
+
+| Folder | Description | Source |
+|--------|-------------|--------|
+| PocketTTS | Pocket TTS | [CYPKNFT/pocket-tts](https://github.com/CYPKNFT/pocket-tts) |
+| Qwen3TTS | Qwen3 text-to-speech model | [CYPKNFT/Qwen3-TTS](https://github.com/CYPKNFT/Qwen3-TTS) |

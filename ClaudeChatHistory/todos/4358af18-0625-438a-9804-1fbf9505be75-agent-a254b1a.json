@@ -1,0 +1,42 @@
+[
+  {
+    "content": "Explore JARVIS directory structure and contents",
+    "status": "completed",
+    "activeForm": "Exploring JARVIS directory structure"
+  },
+  {
+    "content": "Explore OfflineMPCs directory structure and contents",
+    "status": "completed",
+    "activeForm": "Exploring OfflineMPCs directory structure"
+  },
+  {
+    "content": "Explore Tools directory structure and contents",
+    "status": "completed",
+    "activeForm": "Exploring Tools directory structure"
+  },
+  {
+    "content": "Explore ClaudeChatHistory directory structure",
+    "status": "completed",
+    "activeForm": "Exploring ClaudeChatHistory directory structure"
+  },
+  {
+    "content": "Explore GitHubVault directory structure",
+    "status": "completed",
+    "activeForm": "Exploring GitHubVault directory structure"
+  },
+  {
+    "content": "Explore .claude and .git directories",
+    "status": "completed",
+    "activeForm": "Exploring .claude and .git directories"
+  },
+  {
+    "content": "Read key files in each component for deeper understanding",
+    "status": "completed",
+    "activeForm": "Reading key files for deeper understanding"
+  },
+  {
+    "content": "Design comprehensive submodule architecture plan",
+    "status": "in_progress",
+    "activeForm": "Designing submodule architecture plan"
+  }
+]
